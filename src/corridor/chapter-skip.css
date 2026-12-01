@@ -1,0 +1,7 @@
+.journey-chapter-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 34px 8px 0}
+.journey-chapter-status{display:inline-flex;border:1px solid #97b39a66;border-radius:20px;padding:3px 10px;color:#c7d6b9;font-size:10px;letter-spacing:1px}
+.journey-chapter-skip{border:1px solid #9ab5a077;border-radius:6px;background:#294e42;color:#dfebce;padding:7px 12px;font:inherit;font-size:11px;cursor:pointer}
+.journey-chapter-skip:hover{background:#365e4c}.journey-chapter-recap h2{line-height:1.5;margin-top:12px}.journey-chapter-recap .journey-recap-copy{font-size:15px;line-height:2.15;letter-spacing:.2px;margin:20px 0 24px;white-space:normal}
+.journey-chapter-recap .gene-primary{margin-top:0}.journey-chapter-recap .journey-recap-return{border:0;background:none;color:#b5c6b2;font:inherit;font-size:12px;padding:14px 0;margin-left:20px;cursor:pointer}
+.journey-recap-notebook{border-top:1px solid #9ab5a044;margin-top:16px}.journey-recap-notebook p{font-size:12px!important;line-height:2!important}
+@media(max-width:700px){.journey-chapter-tools{margin-right:22px}.journey-chapter-recap .journey-recap-copy{font-size:13px;line-height:2;margin:16px 0 20px}}

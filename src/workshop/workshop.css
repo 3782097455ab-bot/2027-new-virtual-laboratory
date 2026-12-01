@@ -1,0 +1,31 @@
+.workshop { --ws-ink:#eef4eb; --ws-muted:#b0c7bd; --ws-border:#41615b; background:#102323; color:var(--ws-ink); border:1px solid var(--ws-border); border-radius:16px; width:min(960px,96vw); max-width:96vw; max-height:94dvh; margin:auto; padding:0; overflow:auto; font: 400 15px/1.5 system-ui,sans-serif; box-shadow:0 20px 80px #05131585; color-scheme:dark; }
+.workshop::backdrop { background:#041011d9; }
+.workshop button,.workshop select,.workshop input:not([type=range]) { color:var(--ws-ink); background:#1d3938; border:1px solid var(--ws-border); border-radius:6px; padding:.42rem .7rem; font:inherit; }
+.workshop button:enabled:hover,.workshop summary:hover { color:#ffe9be; border-color:#d2ac71; cursor:pointer; }
+.workshop button:disabled,.workshop select:disabled { opacity:.62; }
+.workshop :focus-visible { outline:3px solid #ffd289; outline-offset:2px; }
+.workshop h1,.workshop h2,.workshop p { margin:0; }
+.workshop h1 { font-size:clamp(22px,3vw,33px); font-weight:700; }
+.workshop h2 { font-size:19px; font-weight:670; }
+.workshop p { margin:.45rem 0; }
+.workshop small,.workshop label,.workshop summary { color:var(--ws-muted); }
+.workshop-head,.workshop-nav,.ws-buttons,.workshop-head>div:last-child,.workshop-nav>div,.ws-inputs { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+.workshop-head,.workshop-nav { justify-content:space-between; padding:12px 22px; border-bottom:1px solid var(--ws-border); }
+.workshop-nav button[aria-pressed=true],.workshop .ws-primary { color:#192a21; background:#f1c781; border-color:#f1c781; font-weight:650; }
+.workshop-body { padding:16px 22px 24px; display:grid; gap:12px; }
+.workshop-grid { display:grid; grid-template-columns:minmax(200px,.85fr) minmax(250px,1.15fr); gap:12px; }
+.workshop-panel,.workshop-brief { padding:16px 19px; border:1px solid var(--ws-border); border-radius:10px; }
+.workshop-panel { background:#162f2e; }
+.workshop-panel label { display:grid; margin:.5rem 0; gap:3px; }
+.workshop-panel small { display:block; }
+.workshop-panel select,.workshop-panel input { min-width:0; }
+.workshop-map { background:#102827; }
+.construct-view { height:155px; background:radial-gradient(ellipse at 50% 80%,#254542,transparent 75%); }
+.construct-view canvas { width:100%; height:100%; display:block; }
+.workshop input[type=range] { width:100%; accent-color:#f1c781; }
+.ws-evidence { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:8px; margin:8px 0; }
+.ws-evidence>div { padding:8px 10px; border-left:2px solid #74af9c; background:#1e3a38; }
+.ws-log { padding:8px 0; border-top:1px solid var(--ws-border); }
+.ws-inputs label { flex:1; }
+@media(max-width:600px) { .workshop-grid { grid-template-columns:1fr; } .workshop-body,.workshop-head,.workshop-nav { padding:12px; } }
+

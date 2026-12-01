@@ -1,0 +1,5 @@
+.copy-track {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:14px 0;}
+.copy-track>div {display:grid;text-align:center;align-items:center;gap:3px;padding:6px 2px;background:#172726;border:1px solid #475a51;}
+.copy-track .copy-target {border-top:4px solid #d9aa64;}
+.copy-track .copy-covered {background:#325a51;}
+.copy-track span {font-weight:800;color:#a9e4ce;}

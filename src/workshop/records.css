@@ -1,0 +1,6 @@
+.record-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.record-cards article{padding:12px;border:1px solid var(--ws-border);border-radius:9px}
+.record-photo,.record-strip{height:64px;margin:10px 0;border:1px solid #659085;border-radius:6px;background-color:#29413c}
+.record-photo{background-image:radial-gradient(circle at 34% 48%,#e2dbb2 0 4%,transparent 5%),radial-gradient(circle at 60% 59%,#d8d6b3 0 5%,transparent 6%),radial-gradient(circle at 54% 32%,#dad6b1 0 3%,transparent 4%)}
+.record-strip{background:linear-gradient(0deg,#1d292c 44%,#afc3bc 45% 49%,#233533 50%)}
+.record-photo.record-1{transform:scaleX(-1)}

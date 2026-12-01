@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+	<rect x="5.5" y="2.5" width="45" height="51" rx="6.5" ry="6.5" style="fill:#fff"/>
+	<path d="M44,4a5,5,0,0,1,5,5V47a5,5,0,0,1-5,5H12a5,5,0,0,1-5-5V9a5,5,0,0,1,5-5H44m0-3H12A8,8,0,0,0,4,9V47a8,8,0,0,0,8,8H44a8,8,0,0,0,8-8V9a8,8,0,0,0-8-8Z" style="fill:#9eaeb9"/>
+	<circle cx="15.5" cy="17.5" r="0.5" style="fill:#fff"/>
+	<path d="M15.5,15A2.5,2.5,0,1,0,18,17.5,2.5,2.5,0,0,0,15.5,15Z" style="fill:#9eaeb9"/>
+	<rect x="21" y="16" width="22" height="3" rx="1.5" ry="1.5" style="fill:#fff"/>
+	<path d="M41.5,16h-19a1.5,1.5,0,0,0,0,3h19a1.5,1.5,0,0,0,0-3Z" style="fill:#9eaeb9"/>
+	<circle cx="15.5" cy="26.5" r="0.5" style="fill:#fff"/>
+	<path d="M15.5,24A2.5,2.5,0,1,0,18,26.5,2.5,2.5,0,0,0,15.5,24Z" style="fill:#9eaeb9"/>
+	<rect x="21" y="25" width="22" height="3" rx="1.5" ry="1.5" style="fill:#fff"/>
+	<path d="M41.5,25h-19a1.5,1.5,0,0,0,0,3h19a1.5,1.5,0,0,0,0-3Z" style="fill:#9eaeb9"/>
+	<circle cx="15.5" cy="35.5" r="0.5" style="fill:#fff"/>
+	<path d="M15.5,33A2.5,2.5,0,1,0,18,35.5,2.5,2.5,0,0,0,15.5,33Z" style="fill:#9eaeb9"/>
+	<rect x="21" y="34" width="22" height="3" rx="1.5" ry="1.5" style="fill:#fff"/>
+	<path d="M41.5,34h-19a1.5,1.5,0,0,0,0,3h19a1.5,1.5,0,0,0,0-3Z" style="fill:#9eaeb9"/>
+</svg>

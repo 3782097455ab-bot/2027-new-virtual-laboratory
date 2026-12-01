@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="13px" height="21px" viewBox="0 0 13 21" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.2 (67145) - http://www.bohemiancoding.com/sketch -->
+    <title>Back-Arrow</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="iPhone-X-Course" transform="translate(-12.000000, -56.000000)" fill="#3DA0E1">
+            <path d="M21.9063828,56.9899495 L12,66.5 L21.9063828,76.0100505 C22.482585,76.5632002 23.392592,76.5632002 23.9687943,76.0100505 L23.9687943,76.0100505 C24.5155283,75.4851901 24.5332603,74.6164912 24.0083999,74.0697572 C23.9954689,74.0562872 23.9822642,74.0430826 23.9687943,74.0301515 L16.1248229,66.5 L23.9687943,58.9698485 C24.5155283,58.4449881 24.5332603,57.5762892 24.0083999,57.0295552 C23.9954689,57.0160852 23.9822642,57.0028806 23.9687943,56.9899495 L23.9687943,56.9899495 C23.392592,56.4367998 22.482585,56.4367998 21.9063828,56.9899495 Z" id="Back-Arrow"></path>
+        </g>
+    </g>
+</svg>

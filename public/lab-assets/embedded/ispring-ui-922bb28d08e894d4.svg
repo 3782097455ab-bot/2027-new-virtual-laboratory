@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Слой_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="35px" height="35px" viewBox="0 0 35 35" enable-background="new 0 0 35 35" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M17.5,35C27.138,35,35,27.14,35,17.5C35,7.862,27.138,0,17.5,0
+	C7.861,0,0,7.862,0,17.5C0,27.14,7.861,35,17.5,35z"/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="17.4995" y1="2.6504" x2="17.4995" y2="32.3504">
+	<stop  offset="0" style="stop-color:#FF825C"/>
+	<stop  offset="1" style="stop-color:#FF4D12"/>
+</linearGradient>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="url(#SVGID_1_)" d="M17.5,34c9.087,0,16.5-7.412,16.5-16.5
+	c0-9.088-7.412-16.5-16.5-16.5S1,8.413,1,17.5C1,26.588,8.412,34,17.5,34z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M15.5,9.001c0-2,3.999-2,3.999,0L18.999,21
+	c-0.061,1.498-2.937,1.5-3,0L15.5,9.001z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M17.5,28c1.102,0,2-0.897,2-2c0-1.102-0.897-2-2-2
+	c-1.102,0-1.999,0.898-1.999,2C15.5,27.103,16.398,28,17.5,28z"/>
+</svg>

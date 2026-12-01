@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="32px" height="32px" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 1.10344 1.10345"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:white}
+    .fil0 {fill:black;fill-opacity:0.749020}
+   ]]>
+  </style>
+ </defs>
+ <g id="Слой_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M0.172405 0l0.758629 0c0.0948238,0 0.172405,0.0775813 0.172405,0.172405l0 0.758639c0,0.0948238 -0.0775813,0.172405 -0.172405,0.172405l-0.758629 0c-0.0948238,0 -0.172405,-0.0775813 -0.172405,-0.172405l0 -0.758639c0,-0.0948238 0.0775813,-0.172405 0.172405,-0.172405z"/>
+  <rect class="fil1" x="0.379285" y="0.34484" width="0.413819" height="0.137945"/>
+  <rect class="fil1" x="0.34482" y="0.655175" width="0.41379" height="0.13793"/>
+  <polygon class="fil1" points="0.27584,0.4138 0.448255,0.241385 0.448255,0.586214 "/>
+  <polygon class="fil1" points="0.862065,0.724144 0.68965,0.55172 0.68965,0.896559 "/>
+ </g>
+</svg>

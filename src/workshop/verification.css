@@ -1,0 +1,13 @@
+.gel-columns {display:grid; grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:12px 0;}
+.workshop .gel-lane {padding:5px 4px;display:grid;align-content:start;gap:4px;text-align:center;}
+.workshop .gel-lane[aria-pressed=true] {outline:2px solid #f1c781;outline-offset:-2px;}
+.gel-field,.gel-crop {position:relative;display:block;background:linear-gradient(90deg,#101b25,#29343c,#111c24);overflow:hidden;}
+.gel-field {height:155px;}
+.gel-band {position:absolute;left:18%;right:18%;height:4px;border-radius:50%;background:#e6f2ec;box-shadow:0 0 4px #d3ece6;}
+.gel-mark,.gel-probe {position:absolute;left:0;right:0;border-top:1px dashed #edb762;} .gel-probe {border-top:2px dotted #8ee6df;}
+.gel-crop {height:62px;max-width:210px;margin:12px 0;border:1px solid #61817b;}
+.gel-crop i {top:48%;}
+.gel-observations {display:flex;gap:14px;}
+.gel-image {display:block;width:120px;height:70px;background-color:#122522;background-image:radial-gradient(ellipse at 45% 44%,var(--signal) 6%,transparent 10%),radial-gradient(ellipse at 67% 66%,var(--signal) 5%,transparent 9%);}
+.gel-image.bright {--signal:#a4eeaa;} .gel-image.dim {--signal:#506a57;}
+.workshop-panel select {max-width:100%;}

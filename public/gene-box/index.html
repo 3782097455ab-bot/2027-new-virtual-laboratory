@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d24">
+  <meta name="description" content="沿着复制叉解开 DNA，为新链逐个选入互补碱基。">
+  <title>碱基筑造师 · DNA 半保留复制</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="challenge.css?v=3">
+  <link rel="stylesheet" href="campaign.css?v=3">
+  <script src="replication.js" defer></script>
+  <script src="challenge-model.js" defer></script>
+  <script src="challenge-scene.js" defer></script>
+  <script src="challenge.js?v=3" defer></script>
+  <script src="game.js?v=31" defer></script>
+  <script src="campaign-levels.js?v=3" defer></script>
+  <script src="expression.js?v=3" defer></script>
+  <script src="campaign.js?v=3" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-identity">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>碱基筑造师</span>
+      </div>
+      <button id="home-button" class="menu-button" type="button" data-action="home" hidden>
+        <span aria-hidden="true">←</span> <span class="home-label">返回主菜单</span>
+      </button>
+    </div>
+    <nav aria-label="主导航">
+      <button type="button" data-dialog="mechanism">复制机制</button>
+      <button type="button" data-dialog="rules">玩法说明</button>
+      <button type="button" data-dialog="genes">基因图鉴</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-labelledby="title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-topic"><span></span>DNA 半保留复制</p>
+        <h1 id="title" tabindex="-1"><span>碱基</span><span>筑造师</span></h1>
+        <p class="hero-copy">从复制叉上的一个碱基，到两个子细胞。<br class="desktop-break">沿关卡地图探索 DNA 复制、基因表达和后代性状。</p>
+        <div class="hero-actions">
+          <button type="button" class="primary" data-action="quick">开始筑链短局 <span aria-hidden="true">↗</span></button>
+          <button type="button" class="primary outlined" data-action="map">关卡地图 <span aria-hidden="true">↗</span></button>
+          <button type="button" class="primary" data-action="play">基础练习 <span aria-hidden="true">↗</span></button>
+          <button type="button" class="primary outlined" data-action="challenge">双叉挑战 <span aria-hidden="true">↗</span></button>
+          <button type="button" class="primary outlined" data-action="demo">观看演示 <span aria-hidden="true">▷</span></button>
+        </div>
+      </div>
+      <div class="hero-footer">
+        <span class="hero-footer-name">有机建造 · 互动科普</span>
+        <span class="hero-footer-line"></span>
+        <span class="hero-footer-steps">解旋 <i></i> 互补配对 <i></i> 新链延伸</span>
+      </div>
+    </section>
+
+    <section id="lab" class="lab" hidden aria-labelledby="lab-title">
+      <header class="lab-head">
+        <div>
+          <p id="lab-kicker" class="section-label">DNA 半保留复制</p>
+          <h2 id="lab-title" tabindex="-1">复制叉</h2>
+        </div>
+        <div class="readouts" aria-label="复制进度">
+          <div id="segment-readout"><span id="segment-label">练习片段</span><strong id="segment">1 / 3</strong></div>
+          <div id="clock-readout"><span>剩余时间</span><strong id="clock">1:15</strong></div>
+          <div id="score-readout"><span>总分</span><strong id="score">0</strong></div>
+          <button id="pause" type="button" class="quiet pause" aria-pressed="false">暂停</button>
+        </div>
+      </header>
+
+      <div class="workspace">
+        <aside class="inspector" aria-label="当前复制位点">
+          <p id="site-caption" class="section-label">当前模板碱基</p>
+          <div class="observed-base">
+            <strong id="observed-letter">A</strong>
+            <span id="observed-name">腺嘌呤</span>
+          </div>
+          <p id="site-context" class="site-context">解旋酶正在打开亲代双链。</p>
+          <button id="zoom" type="button" class="quiet zoom" aria-pressed="false"><span aria-hidden="true">⌖</span> 放大位点</button>
+          <div class="stage-legend" aria-label="复制叉图例">
+            <span><i class="old"></i>亲代链</span>
+            <span><i class="new"></i>新链</span>
+            <span><i class="primer"></i>RNA 引物</span>
+          </div>
+        </aside>
+
+        <figure class="fork">
+          <div class="scene" id="replication-stage">
+            <canvas id="fork-canvas" width="1140" height="486" role="img" aria-describedby="direction-guide">
+              复制叉示意。前导链向右连续延伸，后随链向左逐段延伸，两条新链均沿 5′ 到 3′ 方向合成。
+            </canvas>
+            <p id="scene-note" class="scene-note" hidden>演示已暂停</p>
+          </div>
+          <div id="quick-inspection" hidden></div>
+          <figcaption id="direction-guide" class="direction-guide">
+            <span><b>前导链</b> <span>5′ → 3′</span> 连续延伸</span>
+            <span><b>后随链</b> <span>3′ ← 5′</span> 逐段延伸</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="interaction">
+        <div class="operation-guide" id="lab-guide">
+          <span class="guide-icon" aria-hidden="true">↗</span>
+          <div class="guide-copy">
+            <h3 id="interaction-title">选择互补碱基</h3>
+            <p id="feedback" aria-live="polite">等待解旋酶打开双链</p>
+          </div>
+        </div>
+        <div id="base-controls" class="base-controls" aria-label="选择互补碱基">
+          <button type="button" class="base-key purine" data-base="A" aria-label="A，腺嘌呤"><span class="base-shape"></span><b>A</b><span>腺嘌呤</span></button>
+          <button type="button" class="base-key" data-base="T" aria-label="T，胸腺嘧啶"><span class="base-shape"></span><b>T</b><span>胸腺嘧啶</span></button>
+          <button type="button" class="base-key" data-base="C" aria-label="C，胞嘧啶"><span class="base-shape"></span><b>C</b><span>胞嘧啶</span></button>
+          <button type="button" class="base-key purine" data-base="G" aria-label="G，鸟嘌呤"><span class="base-shape"></span><b>G</b><span>鸟嘌呤</span></button>
+        </div>
+        <button id="demo-play" class="primary" type="button" data-action="play" hidden>开始练习 <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section id="challenge" class="challenge" hidden aria-labelledby="challenge-title">
+      <header class="challenge-header">
+        <div>
+          <p class="section-label" id="challenge-phase">DNA 复制起点</p>
+          <h2 id="challenge-title" tabindex="-1">双叉协作</h2>
+        </div>
+        <div class="challenge-metrics" aria-label="挑战进度">
+          <div class="time-readout"><span>剩余时间</span><strong id="challenge-clock">60″</strong></div>
+          <div><span>已配对</span><strong id="challenge-progress">0 / 16</strong></div>
+          <div><span>得分</span><strong id="challenge-score">0</strong></div>
+        </div>
+      </header>
+
+      <div class="challenge-tools">
+        <div class="fork-switch" aria-label="选择复制叉">
+          <button type="button" data-fork="left" aria-pressed="false"><kbd>Q</kbd> 左叉 <i aria-hidden="true"></i></button>
+          <button type="button" data-fork="right" aria-pressed="true"><kbd>E</kbd> 右叉 <i aria-hidden="true"></i></button>
+        </div>
+        <div class="challenge-options">
+          <button type="button" id="challenge-sound" class="quiet" aria-pressed="false">节拍音：关</button>
+          <button type="button" id="challenge-pause" class="quiet" aria-pressed="false" disabled>暂停</button>
+        </div>
+      </div>
+
+      <div class="challenge-stage">
+        <canvas id="challenge-canvas" width="1160" height="448" role="img"
+          aria-label="双向复制示意：从中心向两侧打开双链。前导链随复制叉前进，后随链向相反方向逐段合成。">
+          双向复制与有丝分裂示意
+        </canvas>
+        <div class="challenge-targets" aria-label="复制、校对与加酶位点"></div>
+        <div id="challenge-overlay" class="challenge-overlay">
+          <div class="challenge-card">
+            <h3 id="challenge-card-title">准备接管复制叉</h3>
+            <p id="challenge-card-copy">按住 A、T、C 或 G，再点新链末端的光圈。左右叉分别用 Q、E 切换。</p>
+            <dl id="challenge-results" class="challenge-results" hidden></dl>
+            <div class="challenge-actions">
+              <button type="button" id="challenge-begin" class="primary">标准 · 60 秒 <span aria-hidden="true">↗</span></button>
+              <button type="button" id="challenge-fast" class="primary outlined">极速 · 38 秒 <span aria-hidden="true">↗</span></button>
+              <button type="button" class="primary outlined" data-action="play">基础练习 <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="challenge-caption">
+        <div class="operation-guide" id="challenge-guide">
+          <span class="guide-icon" aria-hidden="true">↗</span>
+          <div class="guide-copy">
+            <h3 id="challenge-guide-title">下一步操作</h3>
+            <p id="challenge-instruction">按住 A、T、C 或 G，再点新链末端的光圈。</p>
+            <p id="challenge-feedback" class="guide-feedback" aria-live="polite">右叉先热身，两次正确配对后解锁左叉。</p>
+          </div>
+        </div>
+        <span class="beat-display"><i id="challenge-beat" aria-hidden="true"></i>踩拍配对 +2</span>
+      </div>
+      <div class="challenge-dock">
+        <div class="challenge-palette" aria-label="选择碱基">
+          <button class="base-key" type="button" data-tool="A" aria-label="选择 A 腺嘌呤" aria-pressed="false"><span class="base-shape"></span><b>A</b><span>腺嘌呤</span></button>
+          <button class="base-key" type="button" data-tool="T" aria-label="选择 T 胸腺嘧啶" aria-pressed="false"><span class="base-shape"></span><b>T</b><span>胸腺嘧啶</span></button>
+          <button class="base-key" type="button" data-tool="C" aria-label="选择 C 胞嘧啶" aria-pressed="false"><span class="base-shape"></span><b>C</b><span>胞嘧啶</span></button>
+          <button class="base-key" type="button" data-tool="G" aria-label="选择 G 鸟嘌呤" aria-pressed="false"><span class="base-shape"></span><b>G</b><span>鸟嘌呤</span></button>
+        </div>
+        <div class="enzyme-tools" aria-label="选择工具">
+          <button class="quiet" type="button" data-tool="repair" aria-pressed="false"><kbd>Shift</kbd> 校对</button>
+          <button class="quiet" type="button" data-tool="enzyme" aria-pressed="false"><kbd>F</kbd> 加酶</button>
+        </div>
+        <div class="challenge-legend" aria-label="颜色图例"><span><i class="old"></i>亲代链</span><span><i class="new"></i>新链</span><span><i class="primer"></i>引物</span></div>
+      </div>
+    </section>
+
+    <section id="map" class="lab campaign" hidden aria-labelledby="map-title">
+      <header class="lab-head"><div><p class="section-label">碱基筑造师 · 战役</p><h2 id="map-title" tabindex="-1">关卡地图</h2></div></header>
+      <div id="campaign-routes"></div>
+    </section>
+    <section id="mission" class="lab campaign" hidden aria-labelledby="mission-title">
+      <header class="lab-head"><div><p id="mission-route" class="section-label"></p><h2 id="mission-title" tabindex="-1"></h2></div>
+        <div class="mission-nav"><button class="quiet" data-action="map">关卡地图</button><button class="quiet" id="mission-sound" aria-pressed="false">节拍音：关</button><button class="quiet" id="mission-pause">暂停</button></div>
+      </header>
+      <div class="mission-hud"><span id="mission-stage"></span><span id="mission-time"></span></div>
+      <div id="mission-board"></div>
+      <canvas hidden id="mission-division" width="1140" height="460" aria-label="有丝分裂中姐妹染色单体分离，两个子细胞分别获得染色体"></canvas>
+      <div id="mission-guide" class="operation-guide" role="status"><div><p class="section-label">当前操作</p><strong id="mission-hint"></strong><p id="mission-feedback"></p></div></div>
+      <div id="mission-tools" class="mission-tools" aria-label="操作工具"></div>
+      <div id="mission-result"></div>
+    </section>
+    <section id="results" class="results" hidden aria-labelledby="result-title">
+      <div class="result-art"><img src="assets/replication.png" alt="两个子代 DNA 各由一条青色亲代链和一条金色新链组成"></div>
+      <div class="result-content">
+        <p id="result-kicker" class="section-label">练习结算</p>
+        <h2 id="result-title" tabindex="-1">复制完成</h2>
+        <p id="result-copy"></p>
+        <dl id="result-stats" class="result-stats"></dl>
+        <ul id="result-breakdown" class="result-breakdown"></ul>
+        <div class="result-actions">
+          <button id="replay" class="primary" type="button" data-action="play">再玩一局 <span aria-hidden="true">↗</span></button>
+          <button id="quick-exit" type="button" class="primary outlined" data-action="home" hidden><span class="home-label">返回主菜单</span></button>
+          <button id="result-genes" type="button" class="quiet" data-dialog="genes">查看图鉴 <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title">
+    <div class="dialog-head">
+      <h2 id="info-title"></h2>
+      <button id="info-close" class="quiet close" type="button" aria-label="关闭">×</button>
+    </div>
+    <div id="info-content"></div>
+  </dialog>
+
+  <dialog id="segment-dialog" class="info-dialog checkpoint" aria-labelledby="segment-title">
+    <p class="section-label">图鉴已解锁</p>
+    <h2 id="segment-title"></h2>
+    <p id="segment-description"></p>
+    <p id="segment-total" class="section-label"></p>
+    <button id="continue" class="primary" type="button">继续复制 <span aria-hidden="true">↗</span></button>
+  </dialog>
+</body>
+</html>

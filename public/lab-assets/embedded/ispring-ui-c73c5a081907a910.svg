@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Слой_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="35px" height="35px" viewBox="0 0 35 35" enable-background="new 0 0 35 35" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M17.5,35C27.139,35,35,27.138,35,17.5C35,7.861,27.139,0,17.5,0
+	C7.861,0,0,7.861,0,17.5C0,27.138,7.861,35,17.5,35z"/>
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="17.5005" y1="2.6499" x2="17.5005" y2="32.349">
+	<stop  offset="0" style="stop-color:#5CB0FF"/>
+	<stop  offset="1" style="stop-color:#1290FF"/>
+</linearGradient>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="url(#SVGID_1_)" d="M17.5,33.999c9.088,0,16.5-7.412,16.5-16.499
+	S26.587,1,17.5,1C8.413,1,1.001,8.413,1.001,17.5S8.413,33.999,17.5,33.999z"/>
+<path fill="#FFFFFF" d="M18.368,22.5h-3c-0.008-0.463,0-0.897,0-1c0-1.037,0.055-1.881,0.396-2.55
+	c0.344-0.673,1.033-1.423,2.063-2.264c1.028-0.835,1.646-1.384,1.843-1.646c0.313-0.407,0.468-0.862,0.468-1.354
+	c0-0.686-0.275-1.273-0.824-1.766c-0.549-0.489-1.285-0.733-2.215-0.733c-0.896,0-1.646,0.257-2.251,0.767
+	c-0.601,0.51-1.016,1.291-1.243,2.336l-3.236-0.403c0.09-1.5,0.729-2.773,1.912-3.819C13.467,9.022,15.018,8.5,16.948,8.5
+	c2.023,0,3.635,0.531,4.835,1.59c1.196,1.059,1.796,2.289,1.796,3.699c0,0.776-0.223,1.514-0.66,2.208
+	c-0.441,0.694-1.461,1.55-2.82,2.837C18.868,20,18.368,20.5,18.368,22.5L18.368,22.5z M15.368,27.499v-3h3v3H15.368z"/>
+</svg>

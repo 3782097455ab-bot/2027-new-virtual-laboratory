@@ -1,0 +1,8 @@
+.cell-view {margin:12px auto;padding:14px;max-width:380px;border:4px double #7baca3;border-radius:48%;display:grid;justify-items:center;background:#203c3b;min-height:116px;}
+.cell-view>span {font-size:38px;line-height:1.15;color:#e6c17d;}
+.cell-view.lit {box-shadow:inset 0 0 32px #589869;}
+.cell-view.lit>span {color:#c8ffc6;}
+.cell-pair {display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.cell-pair article {padding:12px;border:1px solid #4e6c67;border-radius:8px;}
+.cell-pair button {margin:6px 0 0;}
+@media(max-width:520px){.cell-pair{grid-template-columns:1fr;}}

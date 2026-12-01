@@ -1,0 +1,19 @@
+{
+  "forward": {
+    "zh": "本批图谱闭合，片段索引登记了一个 GFP，箭头向右。将它与本工单要求的方向并排比较，才能判断是否符合要求。图谱还没有给出荧光观察。",
+    "en": "This closed map contains one indexed GFP marker pointing right. Compare that arrow with the order to decide whether the product meets it. The map contains no fluorescence observation."
+  },
+  "reverse": {
+    "zh": "本批图谱闭合，片段索引登记了一个 GFP，箭头向左。接口记录说明能否相接，工单与产物的箭头说明方向是否一致。两项观察回答不同的问题。",
+    "en": "This closed map contains one indexed GFP marker pointing left. Interface records describe whether parts can join. Comparing the order and product arrows tells you whether the orientation matches."
+  },
+  "empty": {
+    "zh": "图谱显示载体闭合，片段索引为空。仅凭闭合外形无法确认 GFP 已登记在产物中，旧展示照片也不能补全当前批次的索引。",
+    "en": "The backbone forms a closed map and its insert index is empty. Ring shape alone cannot establish that a GFP marker is present. A prior exhibition photo cannot fill a gap in this batch record."
+  },
+  "open": {
+    "zh": "本次没有形成闭合图谱。分别核查左、右接口记录。材料出现在桌面上，只说明材料被选中，本批次的产物要依据实际连接结果登记。",
+    "en": "This run produced no closed map. Check the left and right interface records separately. Seeing parts on the bench tells you what was selected. Record the product from the actual connection result."
+  }
+}
+
