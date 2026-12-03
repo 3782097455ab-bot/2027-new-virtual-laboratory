@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type Ref, type RefObject } from 'react';
 import { ArrowDown, ArrowLeft, ArrowUp, ArrowUpRight, BookOpen, Check, ChevronRight, CircleHelp, Dna, Expand, FlaskConical, Leaf, LoaderCircle, MessageCircle, Plus, Settings2, ShieldCheck, Square, Unplug, X } from 'lucide-react';
+import { FloatingLauncher } from './FloatingLauncher';
 import './assistant.css';
 
 type Citation = { id: string; title: string; source: string; location: string; excerpt: string; url: string | null };
@@ -101,8 +102,9 @@ function trapFocus(event: React.KeyboardEvent, root: HTMLElement | null) {
   else if (!event.shiftKey && document.activeElement === nodes.at(-1)) { event.preventDefault(); nodes[0].focus(); }
 }
 
-export function Assistant({ experimentId, catalogLauncher }: {
+export function Assistant({ experimentId, catalogLauncher, language }: {
   experimentId: string | null;
+  language: 'en' | 'zh';
   catalogLauncher?: RefObject<HTMLButtonElement | null>;
 }) {
   const [view, setView] = useState<'closed' | 'dock' | 'full'>(() => new URLSearchParams(window.location.search).has('assistant') ? 'full' : 'closed');
@@ -165,7 +167,7 @@ export function Assistant({ experimentId, catalogLauncher }: {
   }
 
   return <div className="huan-root" data-no-translate>
-    {view === 'closed' && !catalogLauncher && <button ref={launcher} type="button" className="huan-launcher" aria-label="打开环环学习助手" onClick={() => setView('dock')}><span className="huan-launcher-hint">有问题，问环环</span><img src={AVATAR} alt="环环，实验室学习伙伴" /><span className="huan-launcher-bubble"><MessageCircle size={17} /></span></button>}
+    {view === 'closed' && !catalogLauncher && <FloatingLauncher buttonRef={launcher} avatar={AVATAR} language={language} onOpen={() => setView('dock')} />}
     {view !== 'closed' && <div className={`huan-shell huan-shell--${view}`} ref={shell} role="dialog" aria-modal={view === 'full'} aria-label="环环学习助手" onKeyDown={event => { if (view === 'full' && !settings) trapFocus(event, shell.current); }}>
       <header className="huan-header"><div className="huan-header-brand">{view === 'full' ? <button type="button" className="huan-back" onClick={close}><ArrowLeft size={18} /> 返回实验室</button> : <img src={AVATAR} alt="" />}<span><strong>环环<span>学习伙伴</span></strong><small>CirCure · Ask, explore, understand.</small></span></div><div className="huan-header-actions"><button type="button" className="huan-connect-button" onClick={() => setSettings(true)}><span className={status?.configured ? 'is-connected' : ''} />{status?.configured ? '我的 AI 已连接' : '连接我的 AI'}<Settings2 size={15} /></button>{view === 'dock' && <button type="button" className="huan-icon" aria-label="展开独立问答页面" onClick={() => setView('full')}><Expand size={17} /></button>}<button type="button" className="huan-icon" aria-label="关闭学习助手" onClick={close}><X size={19} /></button></div></header>
       <div className="huan-layout">

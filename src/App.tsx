@@ -129,7 +129,7 @@ function App() {
     <div className={`virtual-lab-theme min-h-screen bg-background text-foreground${currentPage === 'vr' ? ' is-vr-guide' : ''}`}>
       {currentPage !== 'catalog' && currentPage !== 'geneBox' && currentPage !== 'vr' && currentPage !== 'corridor' && currentPage !== 'cast' && <LanguageToggle language={language} onToggle={toggleLanguage} />}
       {currentPage !== 'corridor' && currentPage !== 'cast' && currentPage !== 'geneBox' &&
-        <Assistant experimentId={selectedExperiment} catalogLauncher={currentPage === 'catalog' ? assistantEntry : undefined} />}
+        <Assistant language={language} experimentId={selectedExperiment} catalogLauncher={currentPage === 'catalog' ? assistantEntry : undefined} />}
       {headsetMode && currentPage !== 'geneBox' && currentPage !== 'corridor' && currentPage !== 'vr' && !showVRHelp && <HeadsetToolbar onHelp={() => setShowVRHelp(true)} onExit={() => { setHeadsetMode(false); history.replaceState(null, '', location.pathname); }} />}
       {showVRHelp && <div className="vr-guide-overlay" role="dialog" aria-modal="true" aria-label="VR 使用说明"><Suspense fallback={<p>正在打开使用说明…</p>}><VRPage backLabel={currentPage === 'experiment' ? '返回实验' : '返回平台'} onBack={() => setShowVRHelp(false)} onStart={() => { setShowVRHelp(false); handleBackToCatalog(); }} /></Suspense></div>}
       {currentPage === 'catalog' && (

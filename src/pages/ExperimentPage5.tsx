@@ -104,8 +104,6 @@ const IMG = {
   cleanBench: './lab-assets/experiment7/cleanbenchsmall.webp',
   beaker: './lab-assets/experiment4/ppt/beaker.png',
   metalTray: './lab-assets/experiment3/metaltray.png',
-  hospitalLogo: './lab-assets/experiment4/ppt/hospital-logo.png',
-  igemLogo: './lab-assets/experiment4/ppt/igem-logo.png',
   benchBoxLeft: './lab-assets/experiment5/bench-box-left.png',
   benchBoxRight: './lab-assets/experiment5/bench-box-right.png',
   benchBoxOpen: './lab-assets/experiment3/pipettetipboxopen1.png',
@@ -1151,8 +1149,6 @@ const handleStepNavigation = useCallback((stepIndex: number) => {
             <img src={IMG.benchBoxRight} className="pointer-events-none absolute left-[84.25%] top-[25.3%] z-30 w-[1.65%] object-contain" alt="Right Box in Laminar Flow Cabinet" draggable={false} />
             <img src={IMG.benchBlueRack} className="pointer-events-none absolute left-[86.6%] top-[25.55%] z-30 w-[2.05%] object-contain" alt="Blue Well Plate in Laminar Flow Cabinet" draggable={false} />
             <img src={IMG.benchTubes} className="pointer-events-none absolute left-[89.15%] top-[23.7%] z-30 h-[4.2%] w-[2.1%] object-contain" alt="Tube in Laminar Flow Cabinet" draggable={false} />
-            <img src={IMG.hospitalLogo} className="pointer-events-none absolute left-[82.75%] top-[-0.73%] z-30 w-[6.98%] object-contain" alt="First Hospital of Jilin University Emblem" draggable={false} />
-            <img src={IMG.igemLogo} className="pointer-events-none absolute left-[91.37%] top-[1.05%] z-30 w-[7.84%] object-contain" alt="iGEM Logo" draggable={false} />
             <PptReagentRack canClick={needsRackClick} onClick={handleRackClick} rackClickCount={rackClickCount} />
             {step.scene !== 'gel' && <img src={flaskSource} className="pointer-events-none absolute left-[14%] top-[59.5%] z-20 w-[10%] object-contain" alt="Erlenmeyer Flask" />}
             {currentStep !== 8 && <img src={IMG.brownBottle} className="pointer-events-none absolute left-[23.2%] top-[63.8%] z-20 h-[17%] w-[4.8%] object-contain" alt="Brown Liquid Reagent Bottle" draggable={false} />}

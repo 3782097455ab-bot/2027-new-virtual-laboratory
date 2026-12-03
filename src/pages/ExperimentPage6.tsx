@@ -1683,8 +1683,6 @@ const handleStepNavigation = useCallback((stepIndex: number) => {
               <img id="water-bath" src={pptAssets.waterBath} className="pointer-events-none absolute left-[39%] top-[14.4%] z-20 w-[9.2%]" alt="Water Bath" draggable={false} />
               <img id="centrifuge" src={pptAssets.centrifuge} className="pointer-events-none absolute left-[55%] top-[12.5%] z-20 w-[5.1%]" alt="Centrifuge" draggable={false} />
               <img src={pptAssets.cleanBenchSmall} className="pointer-events-none absolute left-[78.7%] top-[6.9%] z-20 w-[13.5%]" alt="Laminar Flow Cabinet" draggable={false} />
-              <img src="./lab-assets/experiment4/ppt/hospital-logo.png" className="pointer-events-none absolute left-[82.75%] top-[-0.73%] z-30 w-[6.98%]" alt="First Hospital of Jilin University Emblem" draggable={false} />
-              <img src="./lab-assets/experiment4/ppt/igem-logo.png" className="pointer-events-none absolute left-[91.37%] top-[1.05%] z-30 w-[7.84%]" alt="iGEM Logo" draggable={false} />
 
               {incubationDisplay && (
                 <div id="incubation-timer" className={`pointer-events-none absolute z-[70] flex items-center gap-2 text-black ${incubationDisplay.temperature === "Ice Bath" ? 'left-[70%] top-[56%]' : 'left-[47.5%] top-[5%]'}`}>

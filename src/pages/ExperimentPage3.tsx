@@ -96,7 +96,7 @@ const I = {
   power:'./lab-assets/experiment3/electrophoresispowersupply.png', chamber:'./lab-assets/experiment3/electrophoresischamber.png',
   chamberOn:'./lab-assets/experiment3/electrophoresischamberconnected.png', ice:'./lab-assets/experiment3/iceboxyellow.png',
   carboy:'./lab-assets/experiment3/reagentcarboyblue.png', pcr:'./lab-assets/experiment3/pcrplate96well.png',
-  pageRack:'./lab-assets/common/img10.png', schoolLogo:'./lab-assets/common/img5.png', igemLogo:'./lab-assets/common/img6.png',
+  pageRack:'./lab-assets/common/img10.png',
   labRack:'./lab-assets/experiment3/811.png', rackBlueMini:'./lab-assets/experiment3/812.png',
   blueWork:'./lab-assets/experiment3/813.png', redWork:'./lab-assets/experiment3/8100.png',
   rackOrange:'./lab-assets/experiment3/8105.png', rackGreen:'./lab-assets/experiment3/8106.png',
@@ -1048,9 +1048,6 @@ const handleStepNavigation=useCallback((stepIndex:number)=>{
               <img id="vortex" src={I.vortex} onClick={()=>handleItemClick('vortex')} className={'absolute left-[75.6%] top-[23.5%] w-[3.2%] '+hl('vortex')} alt="Vortex Mixer"/>
               <img id="centrifuge" src={I.centrifuge} onClick={()=>handleItemClick('centrifuge')} className={'absolute left-[78.9%] top-[13.5%] w-[8.2%] '+hl('centrifuge')} alt="High-speed Centrifuge"/>
               <img id="power" src={I.power} onClick={()=>handleItemClick('power')} className={'absolute left-[87.5%] top-[23.7%] w-[8.7%] '+hl('power')} alt="Electrophoresis Power Supply"/>
-              {/* 右上角标志：PPT P5，校徽 (82.3, 1.2, 6.4)，iGEM (90.1, 1.5, 8.2)。 */}
-              <img src={I.schoolLogo} className="absolute left-[82.5%] top-[1.2%] w-[6%]" alt="University Emblem"/>
-              <img src={I.igemLogo} className="absolute left-[90.7%] top-[1.5%] w-[6.8%]" alt="iGEM Logo"/>
               {/* 右上试管架：橙、红管各右移一个管宽，绿管上移半个可见管身。 */}
               <img id="washMini" src={I.rackOrange} onClick={()=>handleItemClick('washMini')} className={'absolute left-[59.6%] top-[24.2%] h-[5.2%] w-[1.1%] object-contain object-bottom '+(scene.orangeAtWork?'opacity-0 ':'')+hl('washMini')} alt="Orange Wash Buffer Tube"/>
               <img id="s2" src={I.s2} onClick={()=>handleItemClick('s2')} className={'absolute left-[61%] top-[26.7%] w-[1.1%] '+(scene.redAtWork?'opacity-0 ':'')+hl('s2')} alt="Solution II"/>
@@ -1116,8 +1113,6 @@ const handleStepNavigation=useCallback((stepIndex:number)=>{
               </div>
               <img src={I.ultrasonic} className="absolute left-[50%] top-[15.8%] w-[11.5%]" alt="Temperature-controlled Device"/>
               <img src={I.cleanBench} className="absolute left-[76.5%] top-[7.5%] w-[16%]" alt="Laminar Flow Cabinet"/>
-              <img src={I.schoolLogo} className="absolute left-[83.5%] top-[0.5%] w-[6%]" alt="University Emblem"/>
-              <img src={I.igemLogo} className="absolute left-[91%] top-[1%] w-[7%]" alt="iGEM Logo"/>
             </div>
             <div className="absolute inset-0 z-30 pointer-events-none">
               <img id="carboy" src={I.carboy} onClick={()=>handleItemClick('carboy')} className={'absolute left-[23.4%] top-[34%] w-[6.2%] '+hl('carboy')} alt="Reagent Bottle"/>

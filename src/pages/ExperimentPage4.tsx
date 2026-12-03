@@ -432,15 +432,10 @@ export function ExperimentPage({ onBack, onRestart, onWorkshop }: ExperimentPage
                   allow="autoplay; fullscreen"
                   onLoad={handleFrameLoad}
                 />
-                <img
-                  src="./lab-assets/experiment4/preview/first-frame.png"
-                  alt=""
-                  aria-hidden="true"
-                  fetchPriority="high"
-                  className={`pointer-events-none absolute inset-0 z-10 h-full w-full object-fill transition-opacity duration-150 ${
-                    frameReady || frameStartAction !== 0 ? 'opacity-0' : 'opacity-100'
-                  }`}
-                />
+                {!frameReady && frameStartAction === 0 && (
+                  <img src="./lab-assets/experiment4/preview/scene.png" alt="" aria-hidden="true" fetchPriority="high"
+                    className="pointer-events-none absolute inset-0 z-10 h-full w-full object-fill" />
+                )}
               </div>
             </div>
             {!frameReady && (

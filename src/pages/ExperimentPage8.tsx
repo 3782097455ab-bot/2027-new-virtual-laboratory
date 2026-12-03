@@ -23,8 +23,6 @@ const assets = {
   pipetteWithTip: `./lab-assets/experiment8/image72.png`,
   vent: `./lab-assets/experiment8/image6.png`,
   fluorescentLamp: `./lab-assets/experiment8/image8.png`,
-  hospitalLogo: `./lab-assets/experiment8/image9.png`,
-  igemLogo: `./lab-assets/experiment8/image10.png`,
   incubator: `./lab-assets/experiment8/image11.png`,
   colonyPlate: `./lab-assets/experiment8/image12.png`,
   metalTray: `./lab-assets/experiment8/image13.png`,
@@ -516,8 +514,6 @@ function Scene({ stageIndex, activeTarget, isAnimating, isCompleted, lampLit, pi
         onClick={() => onAction('working-tube')}
       />
 
-      <SceneImage src={assets.hospitalLogo} alt="First Hospital of Jilin University Emblem" className="right-[7.5%] top-[1.4%] z-40 w-[5.7%]" />
-      <SceneImage src={assets.igemLogo} alt="iGEM Logo" className="right-[1%] top-[2.2%] z-40 w-[6.5%]" />
     </div>
   );
 }

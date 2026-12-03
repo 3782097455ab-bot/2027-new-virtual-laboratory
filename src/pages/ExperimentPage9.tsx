@@ -148,8 +148,8 @@ export function ExperimentPage({ onBack, onRestart, onWorkshop, onExpression }: 
         </aside>
         <main className="flex min-w-0 flex-1 flex-col overflow-y-auto lab-bench p-3">
           <div ref={viewportRef} className="relative w-full shrink-0 overflow-hidden bg-[#4472c4] lab-canvas-frame" style={{ aspectRatio: crop.width + ' / ' + crop.height }}>
-            {!ready && slideIndex === 0 && <img src="./lab-assets/experiment9/preview/first-frame.jpg" alt="" aria-hidden="true" fetchPriority="high" className="absolute inset-0 h-full w-full object-fill" />}
-            <iframe key={revision} ref={iframeRef} src={`./experiment9-assets/ispring/index.html?v=7&resume=0&startslide=${frameStartSlide}&run=${run}`} onLoad={handleFrameLoad} title="Experiment 9 Interactive Procedure" allow="autoplay; fullscreen" className="absolute max-w-none border-0" style={{
+            {slideIndex === 0 && <img src="./lab-assets/experiment9/preview/scene.jpg" alt="" aria-hidden="true" fetchPriority="high" className="pointer-events-none absolute inset-0 h-full w-full object-fill" />}
+            <iframe key={revision} ref={iframeRef} src={`./experiment9-assets/ispring/index.html?v=7&resume=0&startslide=${frameStartSlide}&run=${run}`} onLoad={handleFrameLoad} title="Experiment 9 Interactive Procedure" allow="autoplay; fullscreen" className="absolute max-w-none border-0 transition-opacity duration-300" style={{
               width: 1296, height: 864, transformOrigin: '0 0', transform: 'scale(' + scale + ')',
               left: -(metrics.left + crop.x * slideScale) * scale,
               top: -(metrics.top + crop.y * slideScale) * scale,

@@ -36,7 +36,7 @@ export default function VRPage({ onBack, onStart, backLabel = '返回平台' }: 
       <div className="vr-guide-body"><figure className="vr-guide-diagram">
         <div className="vr-guide-diagram-heading"><span className="vr-guide-section-number">01</span><MousePointer2 size={16}/><span>操作示意</span><small>第四实验原有画面</small></div>
         <div className="vr-guide-illustration">
-          <div className="vr-guide-screen"><img src="./lab-assets/experiment4/preview/first-frame.png" alt="第四实验原有二维画面，包括实验台、器材和试剂"/><span>原有二维实验界面</span></div>
+          <div className="vr-guide-screen"><img src="./lab-assets/experiment4/preview/scene.png" alt="第四实验原有二维画面，包括实验台、器材和试剂"/><span>原有二维实验界面</span></div>
           <svg className="vr-guide-rays" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><path d="M115 490 L362 215" stroke="#488270" strokeWidth="2" strokeDasharray="7 5" fill="none"/><path d="M884 490 L640 350" stroke="#b49053" strokeWidth="2" strokeDasharray="7 5" fill="none"/><circle cx="362" cy="215" r="8" stroke="#488270" strokeWidth="2" fill="#e9fff1"/><circle cx="640" cy="350" r="8" stroke="#b49053" strokeWidth="2" fill="#fff4d8"/></svg>
           <div className="vr-guide-hand vr-guide-hand--left"><Controller side="left"/><strong>左手柄</strong><small>射线指向目标</small></div>
           <div className="vr-guide-hand vr-guide-hand--right"><Controller side="right"/><strong>右手柄</strong><small>扳机对应鼠标点击</small></div>

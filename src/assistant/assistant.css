@@ -11,9 +11,11 @@
 .huan-entry small { display:block; font-size:10px; color:#657c6c; margin-bottom:7px; letter-spacing:.04em; }
 .huan-entry strong { display:flex; align-items:center; gap:11px; font-size:16px; font-weight:600; }
 .huan-entry-dot { position:absolute; top:11px; right:12px; width:5px; height:5px; background:#79a380; border-radius:50%; }
-.huan-launcher { position:fixed; right:24px; bottom:22px; z-index:310; width:91px; height:104px; border:0; background:transparent; padding:0; filter:drop-shadow(0 8px 10px #1b49352b); transition:transform .25s; }
-.huan-launcher:hover { transform:translateY(-5px) rotate(-3deg); }
-.huan-launcher>img { width:100%; height:100%; object-fit:contain; }
+.huan-launcher { position:fixed; right:24px; bottom:22px; z-index:310; width:91px; height:104px; border:0; background:transparent; padding:0; filter:drop-shadow(0 8px 10px #1b49352b); touch-action:none; cursor:grab; user-select:none; }
+.huan-root .huan-launcher { cursor:grab; }
+.huan-root .huan-launcher:active { cursor:grabbing; }
+.huan-launcher>img { width:100%; height:100%; object-fit:contain; pointer-events:none; }
+.huan-launcher-hint, .huan-launcher-bubble { pointer-events:none; }
 .huan-launcher-hint { position:absolute; right:82px; top:38px; padding:9px 13px; white-space:nowrap; color:#3c5b49; background:#fcfaf4; border:1px solid #d5dfcf; border-radius:13px 13px 0 13px; font-size:12px; box-shadow:0 3px 12px #1b49350c; }
 .huan-launcher-bubble { position:absolute; right:0; bottom:7px; display:grid; place-items:center; width:30px; height:30px; background:#214d3d; color:white; border-radius:50%; border:2px solid #fcfaf4; }
 .huan-shell { position:fixed; z-index:400; display:flex; flex-direction:column; background:var(--huan-paper); overflow:hidden; box-shadow:0 20px 90px #1536292b; animation:huan-arrive .22s ease-out; }
@@ -227,3 +229,9 @@
 .huan-shell--dock .huan-citations summary { font-size:10px; }
 .huan-shell--dock .huan-composer-note { font-size:8px; }
 @media(max-width:760px) { .huan-prompts button { font-size:10px; } .huan-composer-note { font-size:8px; } .huan-rich-text { font-size:13px; } }
+
+.huan-launcher-menu { position:fixed; z-index:315; width:165px; padding:4px; border:1px solid var(--huan-line); border-radius:10px; background:var(--huan-paper); box-shadow:0 6px 20px #193e3433; }
+.huan-launcher-menu button { min-height:34px; width:100%; border:0; border-radius:6px; color:var(--huan-ink); background:transparent; text-align:start; padding:0 10px; font-size:13px; }
+.huan-launcher-menu button:focus-visible, .huan-launcher-menu button:hover { background:var(--huan-mint); outline-offset:0; }
+.huan-restore { position:fixed; z-index:250; top:7px; right:126px; height:34px; border:1px solid #ffffff80; border-radius:999px; background:#153e34; padding:0 10px; color:white; font-size:12px!important; }
+@media(max-width:480px) { .huan-restore { top:9px; right:104px; height:30px; } }
